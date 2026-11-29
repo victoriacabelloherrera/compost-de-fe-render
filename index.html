@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compost de Fe - Render 3D</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+
+<div id="ui">
+  <div class="obra-title">Compost de Fe</div>
+
+  <details open>
+    <summary>Controles</summary>
+
+    <div class="config-content">
+      <p><b>Navegación:</b> Clic izq. (rotar) | Clic der. (arrastrar) | Rueda (zoom).</p>
+
+
+      <button id="toggleCotasBtn" class="btn">Mostrar / Ocultar Medidas</button>
+      <button id="toggleFovBtn" class="btn">Mostrar / Ocultar Campo de la Cámara</button>
+      <button id="captureBtn" class="btn">Simular captura de foto</button>
+
+      <div class="slider-container">
+        <label for="zoomSlider">Zoom de Cámara:</label>
+        <input type="range" id="zoomSlider" min="0.8" max="6" step="0.05" value="2.8">
+      </div>
+
+      <div class="slider-container">
+        <label for="lightSlider">Intensidad de luz:</label>
+        <input type="range" id="lightSlider" min="0.1" max="5.0" step="0.1" value="1.0">
+      </div>
+    </div>
+  </details>
+</div>
+
+<div id="canvas-container"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
